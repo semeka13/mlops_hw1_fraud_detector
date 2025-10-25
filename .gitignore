@@ -1,0 +1,13 @@
+.venv
+venv
+*.DS_Store
+*.csv
+*.png
+*.json
+input/
+output/
+__pycache__/
+*.pyc
+logs/
+catboost_info/
+data/
